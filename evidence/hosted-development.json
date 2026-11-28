@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-28",
+  "cli": "Flagsmith CLI v2.0.0",
+  "environment": "isolated hosted Development",
+  "mutation": "Flagsmith dashboard, with explicit confirmation",
+  "evaluation": "flagsmith evaluate csv_parser_v2; response consumed by consumer.mjs",
+  "candidate": {
+    "enabled": true,
+    "parser": "candidate",
+    "minutes": 150,
+    "expected": 165,
+    "pass": false
+  },
+  "restored": {
+    "enabled": false,
+    "parser": "legacy",
+    "minutes": 165,
+    "expected": 165,
+    "pass": true
+  }
+}
